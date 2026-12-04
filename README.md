@@ -69,11 +69,17 @@ macOS、Windows、Android 使用同一套数据结构与规则，可选坚果云
 
 | 平台 | 文件 |
 | --- | --- |
-| macOS | `weilai-kaoqin-1.2.12-arm64.dmg` |
-| Windows | `weilai-kaoqin-Setup-1.2.12.exe` |
-| Android | `weilai-kaoqin-mobile-1.2.12.apk` |
+| macOS | `weilai-kaoqin-1.3.0-arm64.dmg` |
+| Windows | `weilai-kaoqin-Setup-1.3.0.exe` |
+| Android | `weilai-kaoqin-mobile-1.3.0.apk` |
 
 > 安装包未做代码签名。macOS 首次打开如提示“已损坏”，可右键 App → 打开；Windows 如遇 SmartScreen，请选择“更多信息 → 仍要运行”；Android 需允许安装未知应用。
+
+## 加班与备忘
+
+下班打卡晚于作息结束时间时，会自动生成当天的加班记录。
+
+备忘不依赖待办：可以单独新增、编辑、删除，并关联到某一天。
 
 ## 更新
 
@@ -89,7 +95,7 @@ macOS、Windows、Android 使用同一套数据结构与规则，可选坚果云
 
 ## 关于
 
-- 版本：v1.2.12
+- 版本：v1.3.0
 - 发布：macOS · Windows · Android
 - 数据：默认本地，可选自己的坚果云 WebDAV
 - 源码：不公开，本仓库只存放发布物和更新清单
