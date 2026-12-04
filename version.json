@@ -1,0 +1,10 @@
+{
+  "version": "1.2.12",
+  "publishedAt": "2026-12-04T16:00:00+08:00",
+  "notes": [
+    "新增启动检查更新：支持去更新、跳过此版本和取消。",
+    "更新会跳转到公开 Release 页面，不会自动覆盖当前版本。",
+    "修复未来待办分组、日历显示和手机端交互问题。"
+  ],
+  "releaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.2.12"
+}
