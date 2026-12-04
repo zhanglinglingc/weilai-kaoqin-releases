@@ -1,0 +1,25 @@
+name: Import release assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download private release assets
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
+        run: |
+          mkdir -p assets
+          gh release download v1.3.0 --repo zhanglinglingc/weilai-kaoqin --pattern 'weilai-kaoqin-1.3.0-arm64.dmg' --dir assets
+          gh release download v1.3.0 --repo zhanglinglingc/weilai-kaoqin --pattern 'weilai-kaoqin-Setup-1.3.0.exe' --dir assets
+          ls -lh assets
+      - name: Upload to public release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload v1.3.0 --repo zhanglinglingc/weilai-kaoqin-releases assets/* --clobber
