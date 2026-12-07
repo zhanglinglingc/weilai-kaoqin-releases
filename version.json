@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.21",
   "publishedAt": "2026-12-07T16:40:00+08:00",
   "notes": [
     "PC 1.3.21：当日状态选中色修复；通知精确调度；多通知叠加。",
@@ -7,7 +7,7 @@
   ],
   "releaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.21",
   "desktopVersion": "1.3.21",
-  "androidVersion": "1.3.2",
+  "androidVersion": "1.3.21",
   "desktopReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.21",
-  "androidReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.2"
+  "androidReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.21"
 }
