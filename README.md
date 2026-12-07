@@ -69,8 +69,8 @@ macOS、Windows、Android 使用同一套数据结构与规则，可选坚果云
 
 | 平台 | 文件 |
 | --- | --- |
-| macOS | `weilai-kaoqin-1.3.2-arm64.dmg` |
-| Windows | `weilai-kaoqin-Setup-1.3.2.exe` |
+| macOS | `weilai-kaoqin-1.3.21-arm64.dmg` |
+| Windows | `weilai-kaoqin-Setup-1.3.21.exe` |
 | Android | `weilai-kaoqin-mobile-1.3.2.apk` |
 
 > 安装包未做代码签名。macOS 首次打开如提示“已损坏”，可右键 App → 打开；Windows 如遇 SmartScreen，请选择“更多信息 → 仍要运行”；Android 需允许安装未知应用。
@@ -95,7 +95,7 @@ macOS、Windows、Android 使用同一套数据结构与规则，可选坚果云
 
 ## 关于
 
-- 版本：v1.3.2
+- 版本：v1.3.21
 - 发布：macOS · Windows · Android
 - 数据：默认本地，可选自己的坚果云 WebDAV
 - 源码：不公开，本仓库只存放发布物和更新清单
