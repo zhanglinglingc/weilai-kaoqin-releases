@@ -100,14 +100,14 @@
 ## 下载
 
 - [GitHub Releases](https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/latest)
-  - macOS：`weilai-kaoqin-1.3.22-arm64.dmg`
-  - Windows：`weilai-kaoqin-Setup-1.3.22.exe`
-  - Android：`weilai-kaoqin-mobile-1.3.22.apk`
+  - macOS：`weilai-kaoqin-1.3.23-arm64.dmg`
+  - Windows：`weilai-kaoqin-Setup-1.3.23.exe`
+  - Android：`weilai-kaoqin-mobile-1.3.23.apk`
 
 > 安装包未做代码签名。macOS 首次打开如提示“已损坏”，见下方修复说明。
 > Android 为 debug 签名，首次安装需允许“安装未知应用”。
 
-## 1.3.22 主要更新
+## 1.3.23 主要更新
 
 - 独立「待办」板块，放在考勤和台账之间；
 - 工作 / 个人 / 学习分板块，高 / 中 / 低优先级与置顶；
