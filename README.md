@@ -103,13 +103,14 @@
   - macOS：`weilai-kaoqin-1.3.24-arm64.dmg`
   - Windows：`weilai-kaoqin-Setup-1.3.24.exe`
   - Android：`weilai-kaoqin-mobile-1.3.24.apk`
+- 校验：[SHA256SUMS-1.3.24.txt](https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/download/v1.3.24/SHA256SUMS-1.3.24.txt)
 
 > 安装包未做代码签名。macOS 首次打开如提示“已损坏”，见下方修复说明。
 > Android 为 debug 签名，首次安装需允许“安装未知应用”。
 
 ## 1.3.24 主要更新
 
-- 修复加班不足有效门槛时，“计入调休”被显示成“不计入调休”；
+- 修复加班不足有效门槛时，“计入调休”被错误显示为“不计入调休”；
 - 任何“计入调休”的加班记录都能手动修改获得天数，默认仍按规则折算；
 - 修改报加班费额度后，台账、日历和设置页的说明同步更新；
 - 超出额度时明确提示，并引导按日期重新分配；
