@@ -1,14 +1,16 @@
 {
-  "version": "1.3.23",
-  "publishedAt": "2026-12-08T11:40:00+08:00",
+  "version": "1.3.24",
+  "publishedAt": "2026-12-09T08:50:56+08:00",
   "notes": [
-    "三端统一 1.3.23。",
-    "PC：修复历史待办删除入口和紧凑日历行高。",
-    "Android：历史待办三点菜单可直接删除。"
+    "三端统一 1.3.24。",
+    "修复加班不足有效门槛时，“计入调休”被重置为“不计入调休”。",
+    "任何“计入调休”的加班记录都可以手动修改获得天数；默认仍按规则折算。",
+    "报加班费额度变更后，台账、日历和设置页说明同步更新，超额时提示重新分配。",
+    "移除坚果云账号前增加二次确认。"
   ],
-  "releaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.23",
-  "desktopVersion": "1.3.23",
-  "androidVersion": "1.3.23",
-  "desktopReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.23",
-  "androidReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.23"
+  "releaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.24",
+  "desktopVersion": "1.3.24",
+  "androidVersion": "1.3.24",
+  "desktopReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.24",
+  "androidReleaseUrl": "https://github.com/zhanglinglingc/weilai-kaoqin-releases/releases/tag/v1.3.24"
 }
